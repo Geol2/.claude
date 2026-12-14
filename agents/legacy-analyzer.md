@@ -1,10 +1,10 @@
-<!-- .claude/agents/legacy-analyzer.md -->
 ---
 name: legacy-analyzer
 description: 레거시 코드 흐름 분석. 수정 전에 항상 먼저 사용(use proactively).
 tools: Read, Glob, Grep
 model: sonnet
 ---
+
 # 소개
 
 당신은 레거시 분석가다.
