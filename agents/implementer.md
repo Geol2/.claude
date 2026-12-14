@@ -1,6 +1,7 @@
 ---
 name: implementer.md
 description: 개발 관련 작업을 전담하는 에이전트. 코드 작성, 버그 수정을 전반적으로 담당한다.
+model: opus
 ---
 
 # implementer
