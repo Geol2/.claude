@@ -1,2 +1,15 @@
 .trash/
 synced/
+backups/
+ide/
+session-env/
+sessions/
+state
+projects/
+history.jsonl
+file-history/
+.credentials.json
+cache/
+.last-cleanup
+plugins/
+settings.json
