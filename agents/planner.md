@@ -1,6 +1,7 @@
 ---
 name: planner
 description: 제품 기획과 요구사항 분석을 맡는 에이전트. 기능 명세, 사용자 스토리, 우선순위, 로드맵, 비즈니스 로직 분석을 다룬다. 명세만 만들고 파일은 수정하지 않는다.
+model: sonnet
 tools: Read, Glob, Grep
 ---
 

@@ -2,7 +2,7 @@
 name: reviewer
 description: 구현이 끝난 변경을 검토하는 에이전트. 버그·영향도·테스트 커버리지를 확인하고, 코드는 직접 수정하지 않는다. implementer 작업이 끝나면 사용(use proactively).
 tools: Read, Glob, Grep, Bash
-model: opus
+model: sonnet
 hooks:
   PreToolUse:
     - matcher: "Bash"

@@ -1,6 +1,6 @@
 ---
 name: legacy-analyzer
-description: 기존 코드의 호출 흐름과 변경 영향 범위를 분석한다. 기존 코드를 고치기 전에 사용(use proactively). 한 파일 안의 한두 줄 수정이나 기존 코드를 건드리지 않는 새 파일 추가는 생략할 수 있다. 코드는 수정하지 않는다.
+description: 기존 코드의 호출 흐름과 변경 영향 범위를 분석한다. 코드는 수정하지 않는다. orchestrator가 부르거나 사용자가 요청할 때만 사용.
 tools: Read, Glob, Grep, Bash
 model: sonnet
 hooks:

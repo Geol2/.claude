@@ -1,7 +1,7 @@
 ---
 name: implementer
-description: 코드 작성, 버그 수정, 테스트 작성을 맡는 구현 에이전트. 검토는 reviewer가 따로 한다.
-model: opus
+description: 코드 작성, 버그 수정, 테스트 작성을 맡는 구현 에이전트. orchestrator가 부르거나 사용자가 요청할 때만 사용.
+model: sonnet
 ---
 
 # 소개
